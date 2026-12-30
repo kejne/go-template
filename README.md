@@ -7,7 +7,7 @@ A deterministic, CI-ready Go repository template using [mise](https://mise.jdx.d
 1. Create a repository from `kejne/go-template` on GitHub.
 2. Change the `module` path in `go.mod` to the new repository path.
 3. Rename or replace `cmd/app`.
-4. Review and adapt `AGENTS.md` for the project.
+4. Review and adapt `AGENTS.md` for the project. Choose a license appropriate for the new repository.
 5. Install tools and hooks:
 
    ```sh
@@ -32,6 +32,4 @@ The GitHub Actions workflow runs `hk check --all`. The pre-push hook additionall
 - `.github/workflows/ci.yml` runs the checks in CI with pinned actions.
 - `.github/dependabot.yml` keeps GitHub Actions dependencies current.
 
-## License
-
-MIT
+This template does not select a license for generated repositories.
