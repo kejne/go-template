@@ -21,7 +21,7 @@ Add AGENTS.md containing these project rules:
 
 Add a minimal GitHub Actions CI workflow that runs hk check --all on pushes and pull requests. Pin every third-party action to a full commit SHA and include the version in a comment. Use least-privilege permissions and concurrency cancellation. Add Dependabot configuration for GitHub Actions.
 
-Add .editorconfig, a suitable .gitignore, and an MIT license. Update README.md with setup instructions (`mise install`, `hk install`), the canonical check command, the full-suite command, and a short description of the tooling. If the repository is intended as a GitHub template, include a reusable copy of this prompt and configure the repository as a template through the GitHub API or repository settings.
+Add .editorconfig and a suitable .gitignore. Do not select or add a license unless the repository owner requests one. Update README.md with setup instructions (`mise install`, `hk install`), the canonical check command, the full-suite command, and a short description of the tooling. If the repository is intended as a GitHub template, include a reusable copy of this prompt and configure the repository as a template through the GitHub API or repository settings.
 
 Use the repository's actual module path and Go version. Run `mise install`, then `hk check --all`; fix all failures rather than weakening checks. Review all generated or modified files before finishing.
 ```
